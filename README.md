@@ -1,12 +1,12 @@
-# SecretShare MVP
+# SecretShare — Full MVP Scaffold
 
-Enhanced secure secret sharing application with modern React architecture.
+This repo provides a one-page React + serverless scaffold for SecretShare, implementing:
+- Member-level login gate (password + attempt counting + 24-hour lockout)
+- Per-secret passwords + per-secret lockout and UI lock animation
+- One-time and expiry-limited share links
+- Secure server-side encryption pattern using libsodium (demo + notes for KMS)
+- Audit events and basic activity feed
 
-## Features
-- Secure encryption with KMS integration
-- Modern React hooks and context
-- Production-ready security measures
-- Comprehensive audit logging
+Important: This scaffold contains working pseudocode for serverless endpoints and uses Redis for lock counters and Supabase (Postgres) for storage. Replace placeholder credentials and integrate a managed KMS (AWS KMS / GCP KMS) for production.
 
-## Status
-Ready for agent-assisted development and deployment setup.
+See `.env.example` for environment variables.
